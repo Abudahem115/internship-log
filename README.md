@@ -7,7 +7,8 @@ All entries are written to protect proprietary source code, internal repository 
 ## Stack Used
 
 - **Backend & Web:** Laravel 12 (PHP 8.3+), Vue.js 3, Tailwind CSS v4, Vite, TinyMCE
-- **Data & Infrastructure:** MySQL, Docker / Docker Compose, WSL2 (Ubuntu), Nginx, Linux (`systemd` timers, Restic backups), Git
+- **Database:** MySQL
+- **Server & Infrastructure:** Linux (Ubuntu Server), `systemd` timers, `mysqldump`, Restic (encrypted backups), Docker / Docker Compose, WSL2 (Ubuntu), Nginx, Git
 - **Testing & Tooling:** Pest, Pint, `mPDF` (A4 & 80mm thermal PDF templating), LINE Messaging API, Draw.io
 
 ## Monthly Logs
