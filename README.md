@@ -1,2 +1,24 @@
-# internship-log
-Daily engineering log and technical takeaways from my full-stack software engineering internship at Gravitech Group (Nov 2026 – Mar 2027).
+# Software Engineering Internship Log
+
+Public-safe engineering journal covering my full-stack and software engineering internship at **Gravitech Group** (Pathum Thani, Thailand) from **November 2026 to March 2027**.
+
+All entries abstract proprietary source code, internal repository names, credentials, schemas, and client data. Focus is on architecture decisions, technical problems solved, and operational takeaways.
+
+## Stack Used
+
+- **Backend & Web:** Laravel 12 (PHP 8.3+), Next.js 15.5.4, Vue.js 3, Tailwind CSS v4, Vite
+- **Data & Infrastructure:** MySQL (`mysql2`), Docker / Docker Compose, Nginx, Git
+- **Testing & Tooling:** Playwright (`@playwright/test`), server-side PDF templating
+
+## Monthly Logs
+
+| Month | Primary Focus | Log |
+| --- | --- | --- |
+| November 2026 | Onboarding, PCB job portal, e-commerce/POS platform, A4 PDF pagination, Next.js + MySQL container setup | [2026-11.md](logs/2026-11.md) |
+| December 2026 | Real-time polling logic, production calculations, cache tuning, multi-branch inventory audit & automation scoping | [2026-12.md](logs/2026-12.md) |
+
+## Links
+
+- Portfolio: https://abudahem.me
+- GitHub: https://github.com/Abudahem115
+- LinkedIn: https://www.linkedin.com/in/abdulrahman-majae/
