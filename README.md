@@ -1,4 +1,4 @@
-# Software Engineering Internship Log
+# Full-stack Developer Internship Log
 
 Public-safe engineering journal covering my full-stack and software engineering internship at **Gravitech Group** (Pathum Thani, Thailand) from **November 2026 to March 2027**.
 
