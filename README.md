@@ -12,10 +12,13 @@ All entries are written to protect proprietary source code, internal repository 
 
 ## Monthly Logs
 
-| Month | Primary Focus | Log |
+| Month | Primary Focus | Folder |
 |---|---|---|
-| November 2026 | Onboarding, PCB job portal, e-commerce/POS platform, A4 PDF layout and pagination, Next.js and MySQL container setup | [2026-11.md](logs/2026-11.md) |
-| December 2026 | Real-time polling logic, production calculations, cache optimization, multi-branch inventory auditing, and automation planning | [2026-12.md](logs/2026-12.md) |
+| November 2026 | Onboarding, PCB job portal, e-commerce/POS platform, A4 PDF layout and pagination, Next.js and MySQL container setup | [logs/2026-11/](logs/2026-11/) |
+| December 2026 | Real-time polling logic, production calculations, cache optimization, multi-branch inventory auditing, and automation planning | [logs/2026-12/](logs/2026-12/) |
+| January 2027 | Upcoming | [logs/2027-01/](logs/2027-01/) |
+| February 2027 | Upcoming | [logs/2027-02/](logs/2027-02/) |
+| March 2027 | Upcoming | [logs/2027-03/](logs/2027-03/) |
 
 ## Links
 
