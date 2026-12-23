@@ -1,11 +1,17 @@
 # December 2026 — Workstreams Summary
 
-## Real-Time Polling & Production Calculation Features
+## Account Statements, Reports & ACL (Dec 1–2)
+- Built the **Account Statements** view (consolidating reservations, orders, Debit Notes, and Credit Notes) with month/year picker, cash-in/cash-out chart, and UTF-8 BOM `CSV / XLS / XLSX` exports.
+- Built the **Sales Document Reports** hub with toggleable charts, read-only detail modals, and 9 granular report-level ACL permissions enforced in controllers.
 
-- **Worked on:** Implemented a real-time multi-mode polling/voting module enforcing single-device vote constraints, plus automated real-time production quantity calculations and customized PDF job-tracking/invoice templates.
-- **Takeaway:** Moving derived quantity totals into reactive, single-source calculations prevents mismatch errors between screen previews and exported PDF records.
+## LINE Messaging Alerts (Dec 1, 9)
+- Implemented a scheduled daily `08:00` (`Asia/Bangkok`) LINE summary alert for pending inter-branch warehouse transfers and dispatches.
+- Added configurable two-group LINE notifications for Product Exchanges (pending approval vs. accounting/finance approvals and payments).
 
-## Performance & Cache Tuning
+## Product Repair Module (Dec 8–10)
+- Built the end-to-end **Product Repair** workflow (`Pending → Repairing → Completed → Paid`) enforcing 1 ticket per machine unit, serial-number lookup, warranty status, TinyMCE media notes, pre-order/reservation intake guards, and post-payment edit locks.
+- Linked repair tickets to inter-branch **Stock Transfers**, added A4 & 80mm thermal repair receipt PDF templates, and synced paid repair receipts into Account Statements and Sales Reports.
 
-- **Worked on:** Managed Nginx and browser caching behavior to improve frontend responsiveness and reduce stale-asset issues during iterative testing.
-- **Takeaway:** Pairing predictable cache headers with busted build assets fixes the "works after hard refresh" trap for internal testers.
+## QA, Operations & Stock Audit (Dec 3–4, 11, 16–18)
+- Conducted routine system health checks, multi-branch equipment dispatches, and scheduled physical stock counting.
+- Evaluated workflow bottlenecks for a proposed barcode/serial-number scanning reconciliation tool targeting manual counting time (~7 hrs/week).

@@ -1,21 +1,17 @@
 # November 2026 — Workstreams Summary
 
-## Full-Stack E-Commerce, Inventory & POS Platform
+## Real-Time Polling & Voting Module (Nov 3–4)
+- Designed the MySQL schema (`polls`, `questions`, `answers`, `rounds`, `votes`), admin dashboard (single/multiple choice, timer controls, QR sharing, admin-only charts), and voter UI with a 1-vote-per-device constraint.
 
-- **Worked on:** Contributed to a Laravel 12 (PHP 8.3+) + Vue.js 3 + Tailwind CSS storefront, warehouse/branch inventory, and POS codebase running in Docker, paired with Playwright E2E tests.
-- **Key fix:** Built/tuned an A4 PDF invoice engine handling variable line counts: invoices with 9 or fewer items render on a single page, while 10 or more items auto-paginate with repeating document and table headers.
-- **Takeaway:** Fixed row-count thresholds plus explicit repeating header rules prevent orphaned totals and broken table layouts in generated print documents.
+## PCB Job Management Portal (Nov 4–6, 9, 12)
+- Implemented automatic production quantity calculation (`A * (B1 * B2) = C`) and PDF font adjustments.
+- Built the `Hold / Run / Express / Cancel` status workflow with modal audit metadata, role-based access, global status filtering, and a File Specification **Pipeline** timeline tab.
 
-## PCB Job Management Portal
+## E-Commerce, Accounting & Order Exchange (Nov 10–23, 26–27, 30)
+- Extended the A4 billing invoice renderer (`mPDF`) with automatic multi-page pagination, Sarabun font setup, and unified two-way synced template settings with live preview.
+- Built the full **Order Exchange**, **Credit Note**, and **Debit Note** modules with unified document numbering, approval-gated inventory mutations, defect-warehouse return routing, duplicate-order guards, POS 80mm thermal receipt deltas, and Draw.io workflow diagrams.
+- Migrated local Docker development from Windows to Ubuntu (WSL2) with MySQL backup/restore and `OPcache` tuning.
+- Built the centralized **Sales Documents Dashboard** with 6 KPI cards, quick-action shortcuts, filterable pending approval queues, and recent activity logs.
 
-- **Worked on:** Explored and extended a Laravel + Tailwind CSS v4 (Vite) job portal covering PCB job intake, client records, file uploads, status tracking, and role-based dashboards.
-- **Takeaway:** Mapping intake states and role boundaries upfront keeps upload and dashboard queries predictable as job statuses grow.
-
-## Containerized Next.js + MySQL Web App
-
-- **Worked on:** Worked with a Next.js 15.5.4 App Router application backed by MySQL (`mysql2`), Docker Compose, and standalone DB connectivity health-check scripts.
-- **Takeaway:** Running a fast ping script before starting UI debugging eliminates false positives caused by unreachable database containers.
-
-## Inventory Data Familiarization
-
-- **Worked on:** Reviewed multi-branch filament and spare-parts Bill of Materials (BOM) datasets across 4 branches to understand SKU grouping and stock-tracking gaps.
+## Server Ops & Automated Backups (Nov 25–26)
+- Deployed daily encrypted MySQL backups on Linux using `systemd` timer + `docker exec` + `mysqldump` + **Restic** (01:00 `+07`, 5 databases, deduplicated snapshots) and verified full restore recovery.

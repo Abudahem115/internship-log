@@ -6,16 +6,16 @@ All entries are written to protect proprietary source code, internal repository 
 
 ## Stack Used
 
-- **Backend & Web:** Laravel 12 (PHP 8.3+), Next.js 15.5.4, Vue.js 3, Tailwind CSS v4, Vite
-- **Data & Infrastructure:** MySQL (mysql2 driver), Docker, Docker Compose, Nginx, Git
-- **Testing & Tooling:** Playwright (@playwright/test), server-side PDF generation and templating
+- **Backend & Web:** Laravel 12 (PHP 8.3+), Vue.js 3, Tailwind CSS v4, Vite, TinyMCE
+- **Data & Infrastructure:** MySQL, Docker / Docker Compose, WSL2 (Ubuntu), Nginx, Linux (`systemd` timers, Restic backups), Git
+- **Testing & Tooling:** Pest, Pint, `mPDF` (A4 & 80mm thermal PDF templating), LINE Messaging API, Draw.io
 
 ## Monthly Logs
 
 | Month | Primary Focus | Folder |
 |---|---|---|
-| November 2026 | Onboarding, PCB job portal, e-commerce/POS platform, A4 PDF layout and pagination, Next.js and MySQL container setup | [logs/2026-11/](logs/2026-11/) |
-| December 2026 | Real-time polling logic, production calculations, cache optimization, multi-branch inventory auditing, and automation planning | [logs/2026-12/](logs/2026-12/) |
+| November 2026 | Polling module, PCB job tracking & Hold/Run workflow, A4 PDF pagination (`mPDF`), Order Exchange, Credit/Debit Notes, WSL2 Docker migration, Restic MySQL backups, Sales Documents Dashboard | [logs/2026-11/](logs/2026-11/) |
+| December 2026 | Account Statements & CSV/XLS exports, Sales Document Reports & ACL, Product Repair 4-stage workflow & billing, LINE notifications, multi-branch dispatch & stock audit | [logs/2026-12/](logs/2026-12/) |
 | January 2027 | Upcoming | [logs/2027-01/](logs/2027-01/) |
 | February 2027 | Upcoming | [logs/2027-02/](logs/2027-02/) |
 | March 2027 | Upcoming | [logs/2027-03/](logs/2027-03/) |
