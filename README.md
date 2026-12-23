@@ -13,6 +13,12 @@ Entries are written to avoid disclosing proprietary source code, internal reposi
 - **Backup and Automation:** Restic (encrypted backups), `mysqldump`, `systemd` timers
 - **Testing & Tooling:** Pest, Laravel Pint, `mPDF` (A4 documents and 80mm thermal receipts), LINE Messaging API, Draw.io
 
+## Internship Timeline
+
+- **November 2026:** Onboarding, existing systems, accounting workflows, and infrastructure.
+- **December 2026:** Reporting, automation, repair workflows, and operations.
+- **January–March 2027:** To be documented as work progresses.
+
 ## Monthly Logs
 
 | Month | Primary Focus | Folder |

@@ -14,4 +14,4 @@
 
 ## QA, Operations & Stock Audit (Dec 3–4, 11, 16–18)
 - Conducted routine system health checks, multi-branch equipment dispatches, and scheduled physical stock counting.
-- Evaluated workflow bottlenecks for a proposed barcode/serial-number scanning reconciliation tool targeting manual counting time (~7 hrs/week).
+- Evaluated workflow bottlenecks for a proposed barcode/serial-number scanning reconciliation tool to reduce manual counting friction and improve dispatch accuracy.
